@@ -1,360 +1,470 @@
 {
-  "2026-08-01": {
-    "breakfast": [
-      "KAŞAR PEYNİR",
-      "TOYGA ÇORBA",
-      "DOMATES-SALATALIK",
-      "HAVUÇLU KEK",
-      "YEŞİL ZEYTİN",
-      "SÜT"
-    ],
-    "lunch": [
-      "MANTAR ÇORBA",
-      "ET FAJİTA",
-      "ZY.BARBUNYA",
-      "KARPUZ"
-    ],
-    "dinner": [
-      "TARHANA ÇORBA",
-      "TAVUK SOTE",
-      "FIRIN MAKARNA",
-      "SUPANGLE"
-    ]
-  },
-  "2026-08-02": {
+  "2026-09-01": {
     "breakfast": [
       "BEYAZ PEYNİR",
-      "MERCİMEK ÇORBA",
-      "TEREYAĞ-REÇEL",
-      "ELMA DİL.PATATES",
-      "SİYAH ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "DÜĞÜN ÇORBA",
-      "ETLİ TÜRLÜ",
-      "ŞEHRİYELİ PİRİNÇ PİLAVI",
-      "KASE YOĞURT"
-    ],
-    "dinner": [
-      "ÇEŞMİNİGAR ÇORBA",
-      "FESLEĞEN SOSLU KÖFTE",
-      "ISPANAKLI BÖREK",
-      "VİŞNE KOMPOSTO"
-    ]
-  },
-  "2026-08-03": {
-    "breakfast": [
-      "KREM PEYNİR",
-      "YAYLA ÇORBA",
-      "TAHİN PEKMEZ",
-      "POĞAÇA",
-      "YEŞİL ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "YAYLA ÇORBA",
-      "PİLİÇ ROTİ",
-      "SOSLU SPAGETTİ",
-      "MEVSİM SALATA"
-    ],
-    "dinner": [
-      "SEBZE ÇORBA",
-      "ET MANGALYON",
-      "MEYHANE PİLAVI",
-      "ERİK"
-    ]
-  },
-  "2026-08-04": {
-    "breakfast": [
-      "YUMURTA",
-      "EZOGELİN ÇORBA",
+      "TOYGA ÇORBA",
       "DOMATES-SALATALIK",
-      "AÇMA",
-      "SİYAH ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "ARPA ŞEHRİYE ÇORBA",
-      "KADINBUDU KÖFTE/PÜRE",
-      "ZY.KABAK",
-      "GELİN TATLISI"
-    ],
-    "dinner": [
-      "PAÇA ÇORBA",
-      "ETLİ BAMYA",
-      "ÖZBEK PİLAVI",
-      "HAYDARİ"
-    ]
-  },
-  "2026-08-05": {
-    "breakfast": [
-      "LABNE",
-      "PAÇA ÇORBA",
-      "TEREYAĞ-BAL",
-      "PATATES KIZARTMASI",
-      "YEŞİL ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "MERCİMEK ÇORBA",
-      "DANA HAŞLAMA(120)",
-      "TEREYAĞLI BULGUR PİLAVI",
-      "KARPUZ"
-    ],
-    "dinner": [
-      "MANTAR ÇORBA",
-      "ÇITIR TAVUK/DOM.BİBER",
-      "ISPANAK GRATEN",
-      "FINDIKLI KEŞKÜL"
-    ]
-  },
-  "2026-08-06": {
-    "breakfast": [
-      "KAŞAR PEYNİR",
-      "EZOGELİN ÇORBA",
-      "FINDIK KREMASI",
       "SİMİT",
       "SİYAH ZEYTİN",
       "ÇAY"
     ],
     "lunch": [
-      "TAVUKSUYU ÇORBA",
-      "ETLİ NOHUT",
+      "MERCİMEK ÇORBA",
+      "AKÇAABAT KÖFTE/PAT.SOTE",
+      "ZY.BARBUNYA",
+      "GELİN TATLISI"
+    ],
+    "dinner": [
+      "ARABAŞI ÇORBA",
+      "ETLİ BAMYA",
       "PİRİNÇ PİLAVI",
-      "KARIŞIK TURŞU"
+      "KAVUN"
+    ]
+  },
+  "2026-09-02": {
+    "breakfast": [
+      "KAŞAR PEYNİR",
+      "MERCİMEK ÇORBA",
+      "TEREYAĞ-REÇEL",
+      "ELMA DİL.PATATES",
+      "YEŞİL ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "MANTAR ÇORBA",
+      "TAVUK SOTE",
+      "SOSLU SPAGETTİ",
+      "KOSLOV SALATA"
+    ],
+    "dinner": [
+      "KIRMIZI SEBZE ÇORBA",
+      "PÜRELİ KEBAP",
+      "SEBZE SOTE",
+      "ÇİKOLATALI PUDİNG"
+    ]
+  },
+  "2026-09-03": {
+    "breakfast": [
+      "KREM PEYNİR",
+      "PAÇA ÇORBA",
+      "TAHİN PEKMEZ",
+      "POĞAÇA",
+      "SİYAH ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "TAVUKSUYU ÇORBA",
+      "ETLİ KURU FASULYE",
+      "MELEK PİLAVI",
+      "TURŞU"
     ],
     "dinner": [
       "DOMATES ÇORBA",
-      "DALYAN KÖFTE",
-      "PENNE ARABİATA",
-      "BAHÇE SALATA"
+      "ÇANAK KÖFTE",
+      "CEVİZLİ ERİŞTE",
+      "AYRAN"
     ]
   },
-  "2026-08-07": {
+  "2026-09-04": {
     "breakfast": [
-      "BEYAZ PEYNİR",
-      "YAYLA ÇORBA",
+      "YUMURTA",
+      "EZOGELİN ÇORBA",
       "DOMATES-SALATALIK",
       "AÇMA",
       "YEŞİL ZEYTİN",
       "ÇAY"
     ],
     "lunch": [
-      "TARHANA ÇORBA",
-      "PÜRELİ KEBAP",
-      "SEBZE BUKETİ",
-      "BROWNIE"
+      "TOYGA ÇORBA",
+      "MACAR GULAŞ(120)",
+      "ZY.ŞAKŞUKA",
+      "KADAYIF"
     ],
     "dinner": [
-      "KÖYLÜ ÇORBA",
+      "TEL ŞEHRİYE ÇORBA",
+      "SOSLU BAGET",
+      "TEREYAĞLI BULGUR PİLAVI",
+      "MEVSİM SALATA"
+    ]
+  },
+  "2026-09-05": {
+    "breakfast": [
+      "LABNE",
+      "YAYLA ÇORBA",
+      "TEREYAĞ-BAL",
+      "HAVUÇLU KEK",
+      "SİYAH ZEYTİN",
+      "SÜT"
+    ],
+    "lunch": [
+      "TARHANA ÇORBA",
+      "ETLİ TÜRLÜ",
+      "DOMATESLİ PİRİNÇ PİLAVI",
+      "KASE YOĞURT"
+    ],
+    "dinner": [
+      "ÇEŞMİNİGAR ÇORBA",
+      "MEKSİKA KÖFTE",
+      "BAHÇEVAN USULÜ MAKARNA",
+      "ERİK"
+    ]
+  },
+  "2026-09-06": {
+    "breakfast": [
+      "KAŞAR PEYNİR",
+      "EZOGELİN ÇORBA",
+      "FINDIK KREMASI",
+      "ELMA DİL.PATATES",
+      "YEŞİL ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "GÜLÜKLÜ ÇORBA",
+      "KIYMALI YUMURTA",
+      "MEYHANE PİLAVI",
+      "GÖKKUŞAĞI SALATA"
+    ],
+    "dinner": [
+      "MISIR ÇORBA",
+      "ET TANTUNİ",
+      "ZY.BEZELYE",
+      "EKLER"
+    ]
+  },
+  "2026-09-07": {
+    "breakfast": [
+      "BEYAZ PEYNİR",
+      "TAVUKSUYU ÇORBA",
+      "DOMATES-SALATALIK",
+      "AÇMA",
+      "SİYAH ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "ŞAFAK ÇORBA",
+      "BUT IZGARA/DOM.BİBER",
+      "PİRİNÇ PİLAVI",
+      "ÜZÜM"
+    ],
+    "dinner": [
+      "EZOGELİN ÇORBA",
+      "İZMİR KÖFTE",
+      "ERİŞTE KAVURMA",
+      "HAYDARİ"
+    ]
+  },
+  "2026-09-08": {
+    "breakfast": [
+      "KREM PEYNİR",
+      "MERCİMEK ÇORBA",
+      "TEREYAĞ-REÇEL",
+      "POĞAÇA",
+      "YEŞİL ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "ARPA ŞEHRİYE ÇORBA",
+      "ARNAVUT CİĞERİ(120)",
+      "SEBZE BUKETİ",
+      "KALBURABASTI"
+    ],
+    "dinner": [
+      "PAÇA ÇORBA",
+      "ETLİ NOHUT",
+      "BULGUR PİLAVI",
+      "TURŞU"
+    ]
+  },
+  "2026-09-09": {
+    "breakfast": [
+      "YUMURTA",
+      "YAYLA ÇORBA",
+      "TAHİN PEKMEZ",
+      "PATATES KIZARTMASI",
+      "SİYAH ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "MERCİMEK ÇORBA",
+      "BELEN KÖFTE",
+      "PENNE ARABİATA",
+      "PEMBE SULTAN"
+    ],
+    "dinner": [
+      "ANADOLU ÇORBA",
+      "MANTI",
+      "ZY.KARIŞIK KIZARTMA",
+      "BÖĞÜRTLEN SOSLU MUHALLEBİ"
+    ]
+  },
+  "2026-09-10": {
+    "breakfast": [
+      "LABNE",
+      "EZOGELİN ÇORBA",
+      "DOMATES-SALATALIK",
+      "SİMİT",
+      "YEŞİL ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "YAYLA ÇORBA",
+      "ETLİ TAZE FASULYE",
+      "PEYNİRLİ KOL BÖREK",
+      "VİŞNE KOMPOSTO"
+    ],
+    "dinner": [
+      "SEBZE ÇORBA",
+      "TAVUK ŞİŞ/ELMA DİL.PAT",
+      "ÖZBEK PİLAVI",
+      "AKDENİZ SALATA"
+    ]
+  },
+  "2026-09-11": {
+    "breakfast": [
+      "KAŞAR PEYNİR",
+      "TAVUKSUYU ÇORBA",
+      "TEREYAĞ-BAL",
+      "POĞAÇA",
+      "SİYAH ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "MANTAR ÇORBA",
+      "ŞEHRİYELİ GÜVEÇ",
+      "ZY.BARBUNYA",
+      "FINDIKLI KEŞKÜL"
+    ],
+    "dinner": [
+      "TARHANA ÇORBA",
       "PATLICAN MUSAKKA",
       "SEBZELİ BULGUR PİLAVI",
       "CACIK"
     ]
   },
-  "2026-08-08": {
+  "2026-09-12": {
+    "breakfast": [
+      "BEYAZ PEYNİR",
+      "MERCİMEK ÇORBA",
+      "FINDIK KREMASI",
+      "HAVUÇLU KEK",
+      "YEŞİL ZEYTİN",
+      "SÜT"
+    ],
+    "lunch": [
+      "BROKOLİ ÇORBA",
+      "FESLEĞEN SOSLU TAVUK",
+      "PİRİNÇ PİLAVI",
+      "MEVSİM SALATA"
+    ],
+    "dinner": [
+      "ALACA ÇORBA",
+      "DALYAN KÖFTE",
+      "FIRIN MAKARNA",
+      "KAVUN"
+    ]
+  },
+  "2026-09-13": {
+    "breakfast": [
+      "YUMURTA",
+      "TEL ŞEHRİYE ÇORBA",
+      "DOMATES-SALATALIK",
+      "ELMA DİL.PATATES",
+      "SİYAH ZEYTİN",
+      "MENEMEN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "TAVUKSUYU ÇORBA",
+      "ETLİ BAMYA",
+      "MEYHANE PİLAVI",
+      "HAVUÇ TARATOR"
+    ],
+    "dinner": [
+      "ŞAFAK ÇORBA",
+      "ETLİ SULTAN KEBABI",
+      "ZY.BROKOLİ",
+      "PORTAKALLI REVANİ"
+    ]
+  },
+  "2026-09-14": {
     "breakfast": [
       "KREM PEYNİR",
+      "EZOGELİN ÇORBA",
+      "TAHİN PEKMEZ",
+      "SİMİT",
+      "YEŞİL ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "DOMATES ÇORBA",
+      "ORMAN KEBABI",
+      "CEVİZLİ ERİŞTE",
+      "ARMUT"
+    ],
+    "dinner": [
       "MERCİMEK ÇORBA",
+      "FIRIN TAVUK",
+      "MELEK PİLAVI",
+      "GÖKKUŞAĞI SALATA"
+    ]
+  },
+  "2026-09-15": {
+    "breakfast": [
+      "KAŞAR PEYNİR",
+      "PAÇA ÇORBA",
       "TEREYAĞ-REÇEL",
+      "AÇMA",
+      "SİYAH ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "TER.TEL ŞEHRİYE ÇORBA",
+      "KADINBUDU KÖFTE/PÜRE",
+      "ZY.KABAK",
+      "TRİLİÇE"
+    ],
+    "dinner": [
+      "GÜLÜKLÜ ÇORBA",
+      "YUMURTALI ISPANAK",
+      "TEREYAĞLI BULGUR PİLAVI",
+      "KASE YOĞURT"
+    ]
+  },
+  "2026-09-16": {
+    "breakfast": [
+      "LABNE",
+      "YAYLA ÇORBA",
+      "DOMATES-SALATALIK",
+      "ELMA DİL.PATATES",
+      "YEŞİL ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "SOĞAN ÇORBA",
+      "ETLİ NOHUT",
+      "PİRİNÇ PİLAVI",
+      "TURŞU"
+    ],
+    "dinner": [
+      "BUĞDAY ÇORBA",
+      "ADANA KEBAP/LAVAŞ",
+      "BABAGANNUŞ",
+      "ÜZÜM"
+    ]
+  },
+  "2026-09-17": {
+    "breakfast": [
+      "BEYAZ PEYNİR",
+      "MERCİMEK ÇORBA",
+      "FINDIK EZMESİ",
+      "POĞAÇA",
+      "SİYAH ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "SEBZE ÇORBA",
+      "ŞNİTZEL/DOM.BİBER",
+      "BULGUR PİLAVI",
+      "AYRAN"
+    ],
+    "dinner": [
+      "TARHANA ÇORBA",
+      "EKŞİLİ KÖFTE",
+      "SOSLU SPAGETTİ",
+      "BAHÇE SALATA"
+    ]
+  },
+  "2026-09-18": {
+    "breakfast": [
+      "YUMURTA",
+      "TAVUKSUYU ÇORBA",
+      "TEREYAĞ-BAL",
+      "AÇMA",
+      "YEŞİL ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "ÇEŞMİNİGAR ÇORBA",
+      "ÇÖKERTME KEBABI(120)",
+      "ZY.PİYAZ",
+      "TİRAMİSU"
+    ],
+    "dinner": [
+      "ARABAŞI ÇORBA",
+      "MENGEN MUSAKKA",
+      "PEYNİRLİ TEPSİ BÖREĞİ",
+      "KARIŞIK KOMPOSTO"
+    ]
+  },
+  "2026-09-19": {
+    "breakfast": [
+      "KAŞAR PEYNİR",
+      "MERCİMEK ÇORBA",
+      "TAHİN PEKMEZ",
       "HAVUÇLU KEK",
       "SİYAH ZEYTİN",
       "SÜT"
     ],
     "lunch": [
-      "BROKOLİ ÇORBA",
-      "MEKSİKA KÖFTE",
-      "PEYNİRLİ MAKARNA",
-      "NEKTARİN"
+      "ŞAFAK ÇORBA",
+      "SEBZELİ KÖFTE",
+      "MISIRLI PİLAV",
+      "PANZANELLA SALATA"
     ],
     "dinner": [
       "TEL ŞEHRİYE ÇORBA",
-      "FESLEĞEN SOSLU TAVUK",
-      "MELEK PİLAVI",
-      "ÇOBAN SALATA"
+      "TAVUK TANTUNİ",
+      "KARN.HAV.KIZARTMA",
+      "KAZANDİBİ"
     ]
   },
-  "2026-08-09": {
+  "2026-09-20": {
     "breakfast": [
-      "YUMURTA",
+      "KREM PEYNİR",
       "YAYLA ÇORBA",
-      "TAHİN PEKMEZ",
+      "DOMATES-SALATALIK",
       "PATATES KIZARTMASI",
       "YEŞİL ZEYTİN",
       "ÇAY"
     ],
     "lunch": [
-      "SOĞAN ÇORBA",
-      "ETLİ TAZE FASULYE",
-      "PATATESLİ KOL BÖREK",
-      "KARIŞIK KOMPOSTO"
+      "DÜĞÜN ÇORBA",
+      "KABAK KALYE",
+      "PENNE ARABİATA",
+      "KASE YOĞURT"
     ],
     "dinner": [
-      "KIRMIZI SEBZE ÇORBA",
-      "ANKARA TAVA",
-      "ZY.İMAM BAYILDI",
-      "PROFİTEROL"
+      "DOMATES ÇORBA",
+      "TAS KEBABI",
+      "BULGUR PİLAVI",
+      "ERİK"
     ]
   },
-  "2026-08-10": {
+  "2026-09-21": {
     "breakfast": [
-      "LABNE",
+      "BEYAZ PEYNİR",
       "EZOGELİN ÇORBA",
-      "DOMATES-SALATALIK",
-      "SİMİT",
+      "TEREYAĞ-REÇEL",
+      "AÇMA",
       "SİYAH ZEYTİN",
       "ÇAY"
     ],
     "lunch": [
-      "ALACA ÇORBA",
-      "TAVUK BUT IZGARA/DOM.BİBER",
-      "ÖZBEK PİLAVI",
-      "KAVUN"
-    ],
-    "dinner": [
-      "DÜĞÜN ÇORBA",
-      "KIYMALI YUMURTA",
-      "SOSLU SPAGETTİ",
-      "KASE YOĞURT"
-    ]
-  },
-  "2026-08-11": {
-    "breakfast": [
-      "KAŞAR PEYNİR",
-      "TAVUKSUYU ÇORBA",
-      "TEREYAĞ-BAL",
-      "POĞAÇA",
-      "YEŞİL ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "GÜLÜKLÜ ÇORBA",
-      "MANTI",
-      "ZY. KIZARTMA(PAT.BİB.PATA.)",
-      "BÖĞÜRTLEN SOSLU MUHALLEBİ"
+      "YAYLA ÇORBA",
+      "DANA ROSTO/PÜRE",
+      "ZY.TAZE FASULYE",
+      "LİMONLU KEŞKÜL"
     ],
     "dinner": [
       "MANTAR ÇORBA",
-      "TAS KEBABI",
-      "PİRİNÇ PİLAVI",
+      "SULU KÖFTE",
+      "ZERDEÇALLI PİRİNÇ PİLAVI",
       "AKDENİZ SALATA"
     ]
   },
-  "2026-08-12": {
-    "breakfast": [
-      "BEYAZ PEYNİR",
-      "MERCİMEK ÇORBA",
-      "FINDIK KREMASI",
-      "ELMA DİL.PATATES",
-      "SİYAH ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "TOYGA ÇORBA",
-      "İZMİR KÖFTE",
-      "ERİŞTE KAVURMA",
-      "ÜZÜM"
-    ],
-    "dinner": [
-      "TEL ŞEHRİYE ÇORBA",
-      "TAVUKLU SULTAN KEBABI",
-      "ZY.KABAK",
-      "ÇİKOLATALI PUDİNG"
-    ]
-  },
-  "2026-08-13": {
+  "2026-09-22": {
     "breakfast": [
       "YUMURTA",
-      "YAYLA ÇORBA",
-      "DOMATES-SALATALIK",
-      "AÇMA",
-      "YEŞİL ZEYTİN",
-      "MENEMEN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "DOMATES ÇORBA",
-      "ET DÖNER/PİLAV(120)",
-      "MEVSİM SALATA",
-      "AYRAN"
-    ],
-    "dinner": [
-      "ŞAFAK ÇORBA",
-      "ETLİ KURU FASULYE",
-      "DOMATESLİ BULGUR PİLAVI",
-      "KARIŞIK TURŞU"
-    ]
-  },
-  "2026-08-14": {
-    "breakfast": [
-      "KREM PEYNİR",
-      "EZOGELİN ÇORBA",
-      "TAHİN PEKMEZ",
-      "SİMİT",
-      "SİYAH ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "PAÇA ÇORBA",
-      "ETLİ KURU PATLICAN DOLMA",
-      "ZY.BARBUNYA",
-      "TRİLİÇE"
-    ],
-    "dinner": [
-      "MERCİMEK ÇORBA",
-      "TERBİYELİ KÖFTE",
-      "BAHÇIVAN USULÜ MAKARNA",
-      "ELMA"
-    ]
-  },
-  "2026-08-15": {
-    "breakfast": [
-      "KAŞAR PEYNİR",
-      "TEL ŞEHRİYE ÇORBA",
-      "TEREYAĞ-REÇEL",
-      "HAVUÇLU KEK",
-      "YEŞİL ZEYTİN",
-      "SÜT"
-    ],
-    "lunch": [
-      "MANTAR ÇORBA",
-      "SOSLU BAGET",
-      "MISIRLI PİLAV",
-      "BAHÇE SALATA"
-    ],
-    "dinner": [
-      "TARHANA ÇORBA",
-      "ORMAN KEBABI",
-      "PAÇANGA BÖREĞİ",
-      "ŞEFTALİ KOMPOSTO"
-    ]
-  },
-  "2026-08-16": {
-    "breakfast": [
-      "LABNE",
-      "YAYLA ÇORBA",
-      "DOMATES-SALATALIK",
-      "ELMA DİL.PATATES",
-      "SİYAH ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "KIRMIZI SEBZE ÇORBA",
-      "HASANPAŞA KÖFTE",
-      "ARPA ŞEHRİYE PİLAVI",
-      "KARPUZ"
-    ],
-    "dinner": [
-      "ARABAŞI ÇORBA",
-      "PATLICAN MUSAKKA",
-      "NOHUTLU BULGUR PİLAVI",
-      "CACIK"
-    ]
-  },
-  "2026-08-17": {
-    "breakfast": [
-      "BEYAZ PEYNİR",
       "MERCİMEK ÇORBA",
       "FINDIK EZMESİ",
       "POĞAÇA",
@@ -362,202 +472,47 @@
       "ÇAY"
     ],
     "lunch": [
-      "BUĞDAY ÇORBA",
-      "ARNAVUT CİĞERİ(120)",
-      "BÖRÜLCE SALATASI",
-      "KADAYIF"
-    ],
-    "dinner": [
-      "KİLİS ÇORBA",
-      "KÖRİ SOSLU TAVUK",
-      "ÖZBEK PİLAVI",
-      "GÖKKUŞAĞI SALATA"
-    ]
-  },
-  "2026-08-18": {
-    "breakfast": [
-      "YUMURTA",
-      "YAYLA ÇORBA",
-      "TEREYAĞ-BAL",
-      "AÇMA",
-      "SİYAH ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "TAVUKSUYU ÇORBA",
-      "GÖKSU SANDAL",
-      "SOSLU MAKARNA",
-      "PEMBE SULTAN"
-    ],
-    "dinner": [
-      "ŞAFAK ÇORBA",
-      "ÇÖKERTME KEBABI",
-      "SEBZE BUKETİ(KAR.BRO.HAV.)",
-      "MOZAİK PASTA"
-    ]
-  },
-  "2026-08-19": {
-    "breakfast": [
-      "KAŞAR PEYNİR",
       "MERCİMEK ÇORBA",
-      "TAHİN PEKMEZ",
-      "ELMA DİL.PATATES",
-      "YEŞİL ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "SOĞAN ÇORBA",
-      "ETLİ KURU FASULYE",
-      "PİRİNÇ PİLAVI",
-      "KARIŞIK TURŞU"
-    ],
-    "dinner": [
-      "DOMATES ÇORBA",
-      "BELEN KÖFTE",
-      "BULGUR PİLAVI",
+      "PİLİÇ ROTİ",
+      "TEREYAĞLI BULGUR PİLAVI",
       "ÜZÜM"
-    ]
-  },
-  "2026-08-20": {
-    "breakfast": [
-      "KREM PEYNİR",
-      "TOYGA ÇORBA",
-      "DOMATES-SALATALIK",
-      "SİMİT",
-      "SİYAH ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "MERCİMEK ÇORBA",
-      "ŞNİTZEL/ELMA DİL.",
-      "ZY.SOSLU PATLICAN",
-      "SÜTLAÇ"
     ],
     "dinner": [
-      "GÜLÜKLÜ ÇORBA",
-      "YUMURTALI ISPANAK",
-      "CEVİZLİ ERİŞTE",
-      "KASE YOĞURT"
+      "SOĞAN ÇORBA",
+      "ETLİ TÜRLÜ",
+      "ERİŞTE KAVURMA",
+      "HAYDARİ"
     ]
   },
-  "2026-08-21": {
-    "breakfast": [
-      "BEYAZ PEYNİR",
-      "EZOGELİN ÇORBA",
-      "TEREYAĞ-REÇEL",
-      "AÇMA",
-      "YEŞİL ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "TARHANA ÇORBA",
-      "ÇANAK KÖFTE",
-      "PEYNİRLİ KOL BÖREK",
-      "VİŞNE KOMPOSTO"
-    ],
-    "dinner": [
-      "MISIR ÇORBA",
-      "ET MANGALYON",
-      "ŞEHRİYELİ PİRİNÇ PİLAVI",
-      "ÇOBAN SALATA"
-    ]
-  },
-  "2026-08-22": {
-    "breakfast": [
-      "YUMURTA",
-      "MERCİMEK ÇORBA",
-      "FINDIK EZMESİ",
-      "HAVUÇLU KEK",
-      "SİYAH ZEYTİN",
-      "SÜT"
-    ],
-    "lunch": [
-      "SEBZE ÇORBA",
-      "ETLİ DÜĞÜN PİLAVI",
-      "GEMİCİ FASULYE",
-      "İRMİK HELVASI"
-    ],
-    "dinner": [
-      "KÖYLÜ ÇORBA",
-      "TAVUK ŞİŞ/ELMA DİL.",
-      "MEYHANE PİLAVI",
-      "KAVUN"
-    ]
-  },
-  "2026-08-23": {
+  "2026-09-23": {
     "breakfast": [
       "KAŞAR PEYNİR",
       "BUĞDAY ÇOBA",
       "TEREYAĞ-BAL",
       "ELMA DİL.PATATES",
-      "YEŞİL ZEYTİN",
+      "SİYAH ZEYTİN",
       "ÇAY"
     ],
     "lunch": [
-      "TEL ŞEHRİYE ÇORBA",
-      "MENGEN MUSAKKA",
-      "DOMATESLİ PİRİNÇ PİLAVI",
-      "KASE YOĞURT"
+      "TARHANA ÇORBA",
+      "İZMİR KÖFTE",
+      "PİRİNÇ PİLAVI",
+      "AKDENİZ SALATA"
     ],
     "dinner": [
-      "BROKOLİ ÇORBA",
-      "İNEGÖL KÖFTE/DOM.BİBER",
-      "PEYNİRLİ MAKARNA",
-      "MEVSİM SALATA"
+      "TER.TEL ŞEHRİYE ÇORBA",
+      "ET FAJİTA",
+      "SEBZE BUKETİ",
+      "SUPANGLE"
     ]
   },
-  "2026-08-24": {
+  "2026-09-24": {
     "breakfast": [
       "LABNE",
       "TAVUKSUYU ÇORBA",
       "DOMATES-SALATALIK",
       "SİMİT",
-      "SİYAH ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "MANTAR ÇORBA",
-      "FIRIN TAVUK",
-      "TEREYAĞLI BULGUR PİLAVI",
-      "KARPUZ"
-    ],
-    "dinner": [
-      "EZOGELİN ÇORBA",
-      "MANTI",
-      "ZY. KIZARTMA(KAB.BİB.PATL.)",
-      "SARAY SARMA"
-    ]
-  },
-  "2026-08-25": {
-    "breakfast": [
-      "BEYAZ PEYNİR",
-      "TOYGA ÇORBA",
-      "TEREYAĞ-REÇEL",
-      "POĞAÇA",
       "YEŞİL ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "YAYLA ÇORBA",
-      "DALYAN KÖFTE",
-      "SEBZELİ ERİŞTE",
-      "AKDENİZ SALATA"
-    ],
-    "dinner": [
-      "TARHANA ÇORBA",
-      "ELBASAN TAVA",
-      "ŞEHRİYELİ PİRİNÇ PİLAVI",
-      "HAVUÇ-KABAK TARATOR"
-    ]
-  },
-  "2026-08-26": {
-    "breakfast": [
-      "YUMURTA",
-      "EZOGELİN ÇORBA",
-      "TAHİN PEKMEZ",
-      "ELMA DİL.PATATES",
-      "SİYAH ZEYTİN",
-      "MENEMEN",
       "ÇAY"
     ],
     "lunch": [
@@ -568,119 +523,141 @@
     ],
     "dinner": [
       "ŞAFAK ÇORBA",
-      "TAVUK FLEMİNYON",
-      "PENNE ARABİATA",
-      "ELMA"
+      "BUT IZGARA/DOM.BİBER",
+      "MEYHANE PİLAVI",
+      "VİŞNE KOMPOSTO"
     ]
   },
-  "2026-08-27": {
+  "2026-09-25": {
     "breakfast": [
-      "KREM PEYNİR",
-      "MERCİMEK ÇORBA",
-      "DOMATES-SALATALIK",
-      "AÇMA",
-      "YEŞİL ZEYTİN",
-      "ÇAY"
-    ],
-    "lunch": [
-      "ÇEŞMİNİGAR ÇORBA",
-      "PATLICAN KEBABI(120",
-      "PİRİNÇ PİLAVI",
-      "HAYDARİ"
-    ],
-    "dinner": [
-      "TER.TEL ŞEHRİYE ÇORBA",
-      "ETLİ NOHUT",
-      "DOMATESLİ BULGUR PİLAVI",
-      "ÇOBAN SALATA"
-    ]
-  },
-  "2026-08-28": {
-    "breakfast": [
-      "KAŞAR PEYNİR",
+      "BEYAZ PEYNİR",
       "TOYGA ÇORBA",
-      "FINDIK EZMESİ",
+      "TEREYAĞ-REÇEL",
       "POĞAÇA",
       "SİYAH ZEYTİN",
       "ÇAY"
     ],
     "lunch": [
-      "GÜLÜKLÜ ÇORBA",
-      "İÇLİ KÖFTE",
-      "ISPANAK GRATEN",
-      "TİRAMİSU"
+      "TAVUKSUYU ÇORBA",
+      "ET MANGALYON",
+      "PATATESLİ KOL BÖREK",
+      "AYRAN"
     ],
     "dinner": [
-      "BUĞDAY ÇORBA",
-      "TAS KEBABI",
-      "PEYNİRLİ KOL BÖREK",
-      "KARIŞIK KOMPOSTO"
+      "ÇEŞMİNİGAR ÇORBA",
+      "ETLİ KURU FASULYE",
+      "PİRİNÇ PİLAVI",
+      "TURŞU"
     ]
   },
-  "2026-08-29": {
+  "2026-09-26": {
     "breakfast": [
-      "BEYAZ PEYNİR",
-      "YAYLA ÇORBA",
-      "TEREYAĞ-BAL",
+      "YUMURTA",
+      "EZOGELİN ÇORBA",
+      "TAHİN PEKMEZ",
       "HAVUÇLU KEK",
       "YEŞİL ZEYTİN",
       "SÜT"
     ],
     "lunch": [
-      "MISIR ÇORBA",
-      "BARBEKÜ SOSLU TAVUK",
-      "BULGUR PİLAVI",
-      "GÖKKUŞAĞI SALATA"
+      "DOMATES ÇORBA",
+      "TAVUK SOTE",
+      "SEBZELİ BULGUR PİLAVI",
+      "ARMUT"
     ],
     "dinner": [
-      "MERCİMEK ÇORBA",
-      "ETLİ TÜRLÜ",
-      "BAHÇIVAN USULÜ MAKARNA",
-      "KASE YOĞURT"
+      "YAYLA ÇORBA",
+      "İÇLİ KÖFTE",
+      "BÖRÜLCE SALATASI",
+      "GELİN TATLISI"
     ]
   },
-  "2026-08-30": {
+  "2026-09-27": {
+    "breakfast": [
+      "KREM PEYNİR",
+      "PAÇA ÇORBA",
+      "DOMATES-SALATALIK",
+      "PATATES KIZARTMASI",
+      "SİYAH ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "MANTAR ÇORBA",
+      "PATLICAN MUSAKKA",
+      "MELEK PİLAVI",
+      "CACIK"
+    ],
+    "dinner": [
+      "KIRMIZI SEBZE ÇORBA",
+      "ELBASAN TAVA",
+      "PENNE ARABİATA",
+      "BAHÇE SALATA"
+    ]
+  },
+  "2026-09-28": {
+    "breakfast": [
+      "KAŞAR PEYNİR",
+      "TOYGA ÇORBA",
+      "FINDIK EZMESİ",
+      "POĞAÇA",
+      "YEŞİL ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "TER.TEL ŞEHRİYE ÇORBA",
+      "DALYAN KÖFTE",
+      "MEYHANE PİLAVI",
+      "KAVUN"
+    ],
+    "dinner": [
+      "TARHANA ÇORBA",
+      "ÇITIR TAVUK/ELMA DİL.",
+      "ZY.SOSLU PATLICAN",
+      "KADAYIFLI MUHALLEBİ"
+    ]
+  },
+  "2026-09-29": {
+    "breakfast": [
+      "BEYAZ PEYNİR",
+      "YAYLA ÇORBA",
+      "TEREYAĞ-BAL",
+      "SİMİT",
+      "SİYAH ZEYTİN",
+      "ÇAY"
+    ],
+    "lunch": [
+      "TOYGA ÇORBA",
+      "DANA HAŞLAMA(120)",
+      "SOSLU SPAGETTİ",
+      "AKDENİZ SALATA"
+    ],
+    "dinner": [
+      "ARABAŞI ÇORBA",
+      "ETLİ TAZE FASULYE",
+      "PİRİNÇ PİLAVI",
+      "PEMBE SULTAN"
+    ]
+  },
+  "2026-09-30": {
     "breakfast": [
       "YUMURTA",
       "DOMATES-SALATALIK",
       "MERCİMEK ÇORBA",
-      "SİYAH ZEYTİN",
-      "PATATES KIZARTMASI",
-      "ÇAY"
-    ],
-    "lunch": [
-      "DOMATES ÇORBA",
-      "ET STRAGONOF",
-      "ZERDEÇALLI PİRİNÇ PİLAVI",
-      "KARPUZ"
-    ],
-    "dinner": [
-      "TARHANA ÇORBA",
-      "KADINBUDU KÖFTE/PÜRE",
-      "ZY.PİYAZ",
-      "HAŞHAŞLI REVANİ"
-    ]
-  },
-  "2026-08-31": {
-    "breakfast": [
-      "LABNE",
-      "TEREYAĞ-REÇEL",
-      "TAVUKSUYU ÇORBA",
       "YEŞİL ZEYTİN",
-      "AÇMA",
+      "ELMA DİL.PATATES",
       "ÇAY"
     ],
     "lunch": [
-      "TEL ŞEHRİYE ÇORBA",
-      "KARNIYARIK",
-      "NOHUTLU BULGUR PİLAVI",
-      "CACIK"
+      "GÜLÜKLÜ ÇORBA",
+      "MANTI",
+      "ZY.KARIŞIK KIZARTMA",
+      "BROWNIE"
     ],
     "dinner": [
-      "YAYLA ÇORBA",
-      "KIZARMIŞ PİLİÇ/DOM.BİBER",
-      "PEYNİRLİ CEVİZLİ ERİŞTE",
-      "PANZANELLA SALATA"
+      "ARPA ŞEHRİYE ÇORBA",
+      "HASANPAŞA KÖFTE",
+      "SOSLU MAKARNA",
+      "ELMA-ÜZÜM KOMPOSTO"
     ]
   }
 }
