@@ -18,6 +18,9 @@ jobs:
       - name: Python bağımlılıkları
         run: pip install requests openpyxl
 
+      - name: Ayrıştırıcı testleri (regresyon)
+        run: python3 scripts/test_update_menu.py
+
       - name: Menüyü indir ve JSON üret
         run: python3 scripts/update_menu.py
 
